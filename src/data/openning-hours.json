@@ -1,6 +1,6 @@
 {
   "currentOpeningHours": {
-    "openNow": false,
+    "openNow": true,
     "periods": [
       {
         "open": {
@@ -32,7 +32,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 14
+            "day": 21
           }
         },
         "close": {
@@ -42,7 +42,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 14
+            "day": 21
           }
         }
       },
@@ -54,7 +54,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 15
+            "day": 22
           }
         },
         "close": {
@@ -64,7 +64,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 15
+            "day": 22
           }
         }
       },
@@ -76,7 +76,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 16
+            "day": 23
           }
         },
         "close": {
@@ -86,7 +86,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 16
+            "day": 23
           }
         }
       },
@@ -153,6 +153,6 @@
         }
       }
     ],
-    "nextOpenTime": "2026-12-14T10:00:00Z"
+    "nextCloseTime": "2026-12-17T16:00:00Z"
   }
 }
